@@ -1,0 +1,26 @@
+{
+  "monoclonal_antibodies": [
+    {
+      "date_scraped": "2026-11-29",
+      "date_window_start": "2026-11-22",
+      "date_window_end": "2026-11-29",
+      "modality": "monoclonal_antibodies",
+      "website": "https://arxiv.org/",
+      "url": "https://arxiv.org/abs/2611.29935",
+      "date": "2026-11-23",
+      "abstract": "Quantitative Biology > Quantitative Methods arXiv:2611.29935 (q-bio) [Submitted on 23 Nov 2026] Title: GABIF: An Adaptive Guided Graph Denoising Framework for Antibody Conditional Inverse Folding Authors: Mingwei Liu , Xiao Liu , Kai Yi , Feng Tan , Yu Guang Wang View a PDF of the paper titled GABIF: An Adaptive Guided Graph Denoising Framework for Antibody Conditional Inverse Folding, by Mingwei Liu and 4 other authors View PDF HTML (experimental) Abstract: Antibodies play a central role in the human immune system, and their design is critical for vaccine development, therapeutic intervention, and improving human longevity. However, the vast combinatorial search space of antibodies poses a fundamental challenge for de novo discovery. Recent advances in deep learning, particularly denoising diffusion models, have demonstrated strong potential in protein inverse folding. Nevertheless, existing approaches are largely constrained to learning from natural antibody repertoires, thereby generating sequences that closely resemble natural antibodies. Such similarity, however, does not necessarily translate into improved functional performance in downstream applications. In this work, we develop a novel generative protein design model that enables the generation and optimization of antibody sequences tailored to specific downstream tasks and target metrics. Besides training on given an antibody dataset, we guide the generative model by an antibody-antigen binding affinity predictor for conditional discrete diffusion. The model is pre-trained on a given antibody dataset. Meanwhile, an antibody-antigen binding affinity predictor is incorporated as a conditional signal in a discrete diffusion framework, where a regressor serves as the conditional probability to guide the learning of the amino acid probability distribution of sequences under the objective of affinity optimization. In silico experiments demonstrate that our antibody design model achieves performance comparable to state-of-the-art approaches, while the proposed regressor effectively improves binding affinity, as validated by an independent external predictor. Furthermore, our results highlight that the combination of finetuning and supervised guidance provides a powerful paradigm for adapting pretrained models to downstream tasks. Subjects: Quantitative Methods (q-bio.QM) Cite as: arXiv:2611.29935 [q-bio.QM] (or arXiv:2611.29935v1 [q-bio.QM] for this version) https://doi.org/10.48550/arXiv.2611.29935 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Mingwei Liu [ view email ] [v1] Mon, 23 Nov 2026 02:53:21 UTC (497 KB) Full-text links: Access Paper: View a PDF of the paper titled GABIF: An Adaptive Guided Graph Denoising Framework for Antibody Conditional Inverse Folding, by Mingwei Liu and 4 other authors View PDF HTML (experimental) TeX Source view license Current browse context: q-bio.QM < prev | next > new | recent | 2026-11 Change to browse by: q-bio References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spa",
+      "searched_keywords_found_duplicates": [
+        "humanized antibody",
+        "therapeutic antibody"
+      ],
+      "primary_abstract_matched_keywords": [],
+      "secondary_abstract_matched_keywords": [
+        "antigen binding"
+      ],
+      "duplicate_count": 1,
+      "primary_keyword_hits": 0,
+      "secondary_keyword_hits": 2,
+      "score": 3
+    }
+  ]
+}
