@@ -1,0 +1,66 @@
+{
+  "bispecific_antibodies": [
+    {
+      "date_scraped": "2026-12-18",
+      "date_window_start": "2026-12-11",
+      "date_window_end": "2026-12-18",
+      "modality": "bispecific_antibodies",
+      "website": "https://arxiv.org/",
+      "url": "https://arxiv.org/abs/2612.28900",
+      "date": "2026-12-17",
+      "abstract": "Quantitative Biology > Biomolecules arXiv:2612.28900 (q-bio) [Submitted on 17 Dec 2026] Title: Latent-X3: Antibody Design for Frontier Therapeutic Challenges Authors: Latent Labs Team : Daniella Pretorius , Simon Mathis , Rebecca Bartke-Croughan , Amir Motmaen , Bridget Li , Rokas Elijošius , James Vuckovic , Jonathan Crabbé , Henry Kenlay , Prasanth Kumar , Akshay Subramanian , Alex Bridgland , David Li , Mária Vlachynská , Oliver Turnbull , Ward Haddadin , Sean Thompson , Jake Vikoren , Alexander W. R. Nelson , Aishaini Puvanendran , Amedra Basgaran , Paul F. Jaeger , Simon A. A. Kohl View a PDF of the paper titled Latent-X3: Antibody Design for Frontier Therapeutic Challenges, by Latent Labs Team: Daniella Pretorius and 22 other authors View PDF HTML (experimental) Abstract: Therapeutic antibody programmes increasingly demand more than high-affinity binding: antibodies that modulate difficult targets, distinguish closely related ones, and retain function in advanced formats such as bispecifics. Designing such antibodies computationally, from sequence alone, is a long-standing goal. With Latent-X3, we present a frontier AI model that represents a significant step towards the zero-shot design of therapeutic starting points. Antibodies designed by Latent-X3 act as GPCR agonists and antagonists and as ion-channel inhibitors. Designed antibodies to a KRAS G12V peptide-MHC complex enable T-cell-mediated killing of cells displaying the cancer-associated peptide at picomolar concentrations while sparing those displaying the wild-type peptide, which differs by only a single amino acid. Forty bispecific constructs assembled from independently designed binding regions engage both targets simultaneously across three bispecific architectures and without further optimization. These advances reflect Latent-X3's design precision and reliability, demonstrated further by selective binding across seven targets, three experimental structures matching the designed antibody complexes to atomic accuracy and a 100% target-level hit rate on 24 benchmark antigens. By advancing on frontier therapeutic challenges in one model, Latent-X3 constitutes the next step towards the computational design of human-ready molecules. The model is available at this https URL . Comments: Includes ",
+      "searched_keywords_found_duplicates": [
+        "T-cell engager",
+        "bispecific"
+      ],
+      "primary_abstract_matched_keywords": [
+        "bispecific"
+      ],
+      "secondary_abstract_matched_keywords": [],
+      "duplicate_count": 1,
+      "primary_keyword_hits": 3,
+      "secondary_keyword_hits": 0,
+      "score": 4
+    },
+    {
+      "date_scraped": "2026-12-18",
+      "date_window_start": "2026-12-11",
+      "date_window_end": "2026-12-18",
+      "modality": "bispecific_antibodies",
+      "website": "https://arxiv.org/",
+      "url": "https://arxiv.org/abs/2612.18644",
+      "date": "2026-12-11",
+      "abstract": "Computer Science > Artificial Intelligence arXiv:2612.18644 (cs) [Submitted on 11 Dec 2026] Title: A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability Authors: Bill Kay , Bhaskarjit Sarmah , Stefano Pasquali View a PDF of the paper titled A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability, by Bill Kay and 2 other authors View PDF HTML (experimental) Abstract: Sparse autoencoders (SAEs) supply \\emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate. Current U.S.\\ model-risk guidance asks for \\emph{interpretability measures} in validation and concedes that a deployer may never receive the vendor's code, data, or methodology. We make two axes of reason-code trustworthiness operational and \\emph{source-free}, needing no ground-truth feature dictionary. Axis~1 asks whether an input is \\emph{in scope} for the SAE, read from label-free per-input reconstruction metrics. Axis~2 asks whether the surfaced explanation carries the concept that drove the decision: we introduce the \\emph{recovery-gap}, the drop in decodability from the full latent code to the surfaced top-$k$, measured on matched pairs differing only in the concept. Auditing a deployed financial tool-selection agent and a public SAE suite, we show the checks are non-redundant: reconstruction is computed on the full code and never inspects the surfaced subset, so encoding fidelity does not constrain selection fidelity. That the blindness bites is an existence result, shown on a single concept: its reconstruction is indistinguishable from the in-distribution reference ($\\Delta$ rel\\_err $0.0009$, $95\\%$ CI $[-0.004,+0.006]$, against a scale reaching $4.12$ off-manifold), yet its four-latent surfaced set decodes it no better than four random latents would. Of five concepts admitted by a pre-registered floor criterion, the check fires on one. Every effect we report carries a confidence interval and, where applicable, a permutation test, and every number regenerates from a tagged baseline. Our axes abut two of the three axes of prior work, which requires supervised feature dictionaries; the third is a distinct requirement we scope rather than claim. Subjects: Artificial Intelligence (cs.AI) Cite as: arXiv:2612.18644 [cs.AI] (or arXiv:2612.18644v1 [cs.AI] for this version) https://doi.org/10.48550/arXiv.2612.18644 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Bill Kay [ view email ] [v1] Fri, 11 Dec 2026 15:05:15 UTC (138 KB) Full-text links: Access Paper: View a PDF of the paper titled A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability, by Bill Kay and 2 other authors View PDF HTML (experimental) TeX Source view license Additional Features Audio Summary Current browse context: cs.AI < prev | next > new | recent | 2026-12 Change to browse by: cs References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggl",
+      "searched_keywords_found_duplicates": [
+        "BiTE"
+      ],
+      "primary_abstract_matched_keywords": [
+        "BiTE"
+      ],
+      "secondary_abstract_matched_keywords": [],
+      "duplicate_count": 0,
+      "primary_keyword_hits": 1,
+      "secondary_keyword_hits": 0,
+      "score": 1
+    },
+    {
+      "date_scraped": "2026-12-18",
+      "date_window_start": "2026-12-11",
+      "date_window_end": "2026-12-18",
+      "modality": "bispecific_antibodies",
+      "website": "https://arxiv.org/",
+      "url": "https://arxiv.org/abs/2612.26713",
+      "date": "2026-12-16",
+      "abstract": "Quantum Physics arXiv:2612.26713 (quant-ph) [Submitted on 16 Dec 2026] Title: A Geometric Approach to Spatially Coupled Quantum Low-Density Parity-Check Codes Authors: Tefjol Pllaha , Diego Romero View a PDF of the paper titled A Geometric Approach to Spatially Coupled Quantum Low-Density Parity-Check Codes, by Tefjol Pllaha and 1 other authors View PDF HTML (experimental) Abstract: We develop a geometric approach to spatially coupled quantum low-density parity-check codes, complementing existing algebraic constructions. We first show that periodic local stabilizer check patterns on tessellations of $\\R^d$ admit $d$-dimensional tail-biting spatially coupled representations, with coupling memory at most one in each coordinate after a suitable choice of period cell. Motivated by this geometric construction, we establish a general characterization: a finite Pauli parity-check matrix admits a multidimensional tail-biting spatially coupled representation if and only if a nontrivial finite abelian group acts freely on both its check and qubit labels while preserving the Pauli entries. This criterion extends the geometric framework beyond Euclidean lattices, yielding spatially coupled representations for stabilizer codes on finite quotients of hyperbolic tessellations. We illustrate the approach using toric and color codes, the X-cube model, bivariate bicycle codes, and hyperbolic surface codes. Finally, we show that paired puncturing and shortening of Calderbank-Shor-Steane codes preserve a spatially coupled representation when the removed qubits are invariant under a suitable subgroup of the original symmetry group. Our framework provides a geometric interpretation of spatial coupling and a structural foundation for investigating its potential applications to quantum code optimization and decoding. Subjects: Quantum Physics (quant-ph) ; Information Theory (cs.IT) Cite as: arXiv:2612.26713 [quant-ph] (or arXiv:2612.26713v1 [quant-ph] for this version) https://doi.org/10.48550/arXiv.2612.26713 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Tefjol Pllaha [ view email ] [v1] Wed, 16 Dec 2026 14:55:51 UTC (189 KB) Full-text links: Access Paper: View a PDF of the paper titled A Geometric Approach to Spatially Coupled Quantum Low-Density Parity-Check Codes, by Tefjol Pllaha and 1 other authors View PDF HTML (experimental) TeX Source view license Current browse context: quant-ph < prev | next > new | recent | 2026-12 Change to browse by: cs cs.IT math math.IT References & Citations INSPIRE HEP SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individ",
+      "searched_keywords_found_duplicates": [
+        "BiTE"
+      ],
+      "primary_abstract_matched_keywords": [],
+      "secondary_abstract_matched_keywords": [],
+      "duplicate_count": 0,
+      "primary_keyword_hits": 0,
+      "secondary_keyword_hits": 0,
+      "score": 0
+    }
+  ]
+}
