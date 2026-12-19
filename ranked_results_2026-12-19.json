@@ -1,0 +1,45 @@
+{
+  "monoclonal_antibodies": [
+    {
+      "date_scraped": "2026-12-19",
+      "date_window_start": "2026-12-12",
+      "date_window_end": "2026-12-19",
+      "modality": "monoclonal_antibodies",
+      "website": "https://arxiv.org/",
+      "url": "https://arxiv.org/abs/2612.28900",
+      "date": "2026-12-17",
+      "abstract": "Quantitative Biology > Biomolecules arXiv:2612.28900 (q-bio) [Submitted on 17 Dec 2026] Title: Latent-X3: Antibody Design for Frontier Therapeutic Challenges Authors: Latent Labs Team : Daniella Pretorius , Simon Mathis , Rebecca Bartke-Croughan , Amir Motmaen , Bridget Li , Rokas Elijošius , James Vuckovic , Jonathan Crabbé , Henry Kenlay , Prasanth Kumar , Akshay Subramanian , Alex Bridgland , David Li , Mária Vlachynská , Oliver Turnbull , Ward Haddadin , Sean Thompson , Jake Vikoren , Alexander W. R. Nelson , Aishaini Puvanendran , Amedra Basgaran , Paul F. Jaeger , Simon A. A. Kohl View a PDF of the paper titled Latent-X3: Antibody Design for Frontier Therapeutic Challenges, by Latent Labs Team: Daniella Pretorius and 22 other authors View PDF HTML (experimental) Abstract: Therapeutic antibody programmes increasingly demand more than high-affinity binding: antibodies that modulate difficult targets, distinguish closely related ones, and retain function in advanced formats such as bispecifics. Designing such antibodies computationally, from sequence alone, is a long-standing goal. With Latent-X3, we present a frontier AI model that represents a significant step towards the zero-shot design of therapeutic starting points. Antibodies designed by Latent-X3 act as GPCR agonists and antagonists and as ion-channel inhibitors. Designed antibodies to a KRAS G12V peptide-MHC complex enable T-cell-mediated killing of cells displaying the cancer-associated peptide at picomolar concentrations while sparing those displaying the wild-type peptide, which differs by only a single amino acid. Forty bispecific constructs assembled from independently designed binding regions engage both targets simultaneously across three bispecific architectures and without further optimization. These advances reflect Latent-X3's design precision and reliability, demonstrated further by selective binding across seven targets, three experimental structures matching the designed antibody complexes to atomic accuracy and a 100% target-level hit rate on 24 benchmark antigens. By advancing on frontier therapeutic challenges in one model, Latent-X3 constitutes the next step towards the computational design of human-ready molecules. The model is available at this https URL . Comments: Includes ",
+      "searched_keywords_found_duplicates": [
+        "humanized antibody",
+        "therapeutic antibody"
+      ],
+      "primary_abstract_matched_keywords": [
+        "therapeutic antibody"
+      ],
+      "secondary_abstract_matched_keywords": [],
+      "duplicate_count": 1,
+      "primary_keyword_hits": 1,
+      "secondary_keyword_hits": 0,
+      "score": 2
+    },
+    {
+      "date_scraped": "2026-12-19",
+      "date_window_start": "2026-12-12",
+      "date_window_end": "2026-12-19",
+      "modality": "monoclonal_antibodies",
+      "website": "https://arxiv.org/",
+      "url": "https://arxiv.org/abs/2612.23719",
+      "date": "2026-12-15",
+      "abstract": "Quantitative Biology > Biomolecules arXiv:2612.23719 (q-bio) [Submitted on 15 Dec 2026] Title: Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes Authors: Junseok Lee , Yunhak Oh , Namkyeong Lee , Hyunchul Kim , Chanyoung Park View a PDF of the paper titled Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes, by Junseok Lee and 4 other authors View PDF HTML (experimental) Abstract: Discrete structural representations provide a crucial foundation for applying modern machine learning frameworks, including language modeling and large multimodal models to protein structures and their integration with sequences and functional annotations. Despite the central role of antibodies in therapeutic development, effective tokenization of antibody-antigen complex structures remains a challenging problem. In particular, accurately capturing binding sites is difficult due to their high sensitivity to local geometric and energetic perturbations. To address this challenge, we propose a structure tokenization method that preserves binding-relevant compatibility signals during token-based reconstruction. Motivated by a free-energy decomposition of the antibody-antigen complex, we introduce two complementary consistency objectives: a sequence-compatibility term based on inverse-folding distributions and a structural-compatibility term based on distogram distributions. Both are obtained from decoder heads already present in the tokenizer, requiring no additional pretrained scoring model or architectural modification. We evaluate the proposed method on the Rosetta AntibodyDesign (RAbD) benchmark, demonstrating substantial improvements in Binding-lDDT and DockQ, reductions in I-RMSD, and transfer of the resulting tokens to downstream antibody modeling. Comments: AAAI-27 accepted Subjects: Biomolecules (q-bio.BM) ; Machine Learning (cs.LG) Cite as: arXiv:2612.23719 [q-bio.BM] (or arXiv:2612.23719v1 [q-bio.BM] for this version) https://doi.org/10.48550/arXiv.2612.23719 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Submission history From: Junseok Lee [ view email ] [v1] Tue, 15 Dec 2026 04:43:27 UTC (2,120 KB) Full-text links: Access Paper: View a PDF of the paper titled Free-Energy-Inspired Tokenization of Antibody-Antigen Complexes, by Junseok Lee and 4 other authors View PDF HTML (experimental) TeX Source view license Current browse context: q-bio.BM < prev | next > new | recent | 2026-12 Change to browse by: cs cs.LG q-bio References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About arXivLabs arXivLabs: experimental projects with community collaborators arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website. Both individuals and organizations that work with arXivLabs have embr",
+      "searched_keywords_found_duplicates": [
+        "therapeutic antibody"
+      ],
+      "primary_abstract_matched_keywords": [],
+      "secondary_abstract_matched_keywords": [],
+      "duplicate_count": 0,
+      "primary_keyword_hits": 0,
+      "secondary_keyword_hits": 0,
+      "score": 0
+    }
+  ]
+}
