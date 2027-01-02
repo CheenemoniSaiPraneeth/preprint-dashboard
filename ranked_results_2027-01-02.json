@@ -1,0 +1,23 @@
+{
+  "gene_editing": [
+    {
+      "date_scraped": "2027-01-02",
+      "date_window_start": "2026-12-26",
+      "date_window_end": "2027-01-02",
+      "modality": "gene_editing",
+      "website": "https://arxiv.org/",
+      "url": "https://arxiv.org/abs/2612.44835",
+      "date": "2026-12-28",
+      "abstract": "Computer Science > Computer Vision and Pattern Recognition arXiv:2612.44835 (cs) [Submitted on 28 Dec 2026] Title: Continuous Diffusion-based Raw Noise Augmentation for Image Denoising Authors: Hao Wang , Fu-Jen Tsai , Yi-An Chen , Hsuan-Yu Shih , Hong-Yu Chen , Ting-Yu Liu , Chia-Wen Lin View a PDF of the paper titled Continuous Diffusion-based Raw Noise Augmentation for Image Denoising, by Hao Wang and 6 other authors View PDF HTML (experimental) Abstract: Image denoising aims to remove unwanted noise from captured images. Existing denoising models typically improve performance through sophisticated architectural designs. However, effective data augmentation methods for image denoising have been largely overlooked. Because camera ISO varies continuously in real-world imaging pipelines, while existing denoising datasets and methods typically assume discrete noise levels, we propose a novel noise augmentation method that models ISO-dependent noise in continuous space. We propose Continuous Diffusion-based Raw Noise Augmentation (CD-RNA) for raw image denoising, which generates dark frames conditioned on target ISO values to augment training data. CD-RNA implicitly models noise in a continuous space, enabling it to generate noise patterns at ISO values unseen during training. To this end, we propose a novel Recursive Gain Amplifier Module that guides the noise synthesis process for unseen ISO values and improves the quality of continuous noise modeling. By sampling across various ISO values, CD-RNA can generate diverse noise patterns to augment training datasets. Experimental results demonstrate that CD-RNA produces realistic noise patterns, thereby boosting the performance of state-of-the-art denoising models. Comments: 7 pages. Published in ACM Multimedia Asia 2026 (MMAsia '26) Subjects: Computer Vision and Pattern Recognition (cs.CV) Cite as: arXiv:2612.44835 [cs.CV] (or arXiv:2612.44835v1 [cs.CV] for this version) https://doi.org/10.48550/arXiv.2612.44835 Focus to learn more arXiv-issued DOI via DataCite (pending registration) Journal reference: Proceedings of ACM Multimedia Asia (MMAsia '26), December 15-18, 2026, Hanoi, Vietnam. ACM, New York, NY, USA, 7 pages Related DOI : https://doi.org/10.1145/3862739.3863241 Focus to learn more DOI(s) linking to related resources Submission history From: Hao Wang [ view email ] [v1] Mon, 28 Dec 2026 13:26:07 UTC (22,002 KB) Full-text links: Access Paper: View a PDF of the paper titled Continuous Diffusion-based Raw Noise Augmentation for Image Denoising, by Hao Wang and 6 other authors View PDF HTML (experimental) TeX Source view license Additional Features Audio Summary Current browse context: cs.CV < prev | next > new | recent | 2026-12 Change to browse by: cs References & Citations SciX Google Scholar Semantic Scholar export BibTeX citation Loading... BibTeX formatted citation × loading... Data provided by: Bookmark Bibliographic Tools Bibliographic and Citation Tools Bibliographic Explorer Toggle Bibliographic Explorer ( What is the Explorer? ) Connected Papers Toggle Connected Papers ( What is Connected Papers? ) Litmaps Toggle Litmaps ( What is Litmaps? ) scite.ai Toggle scite Smart Citations ( What are Smart Citations? ) Code, Data, Media Code, Data and Media Associated with this Article alphaXiv Toggle alphaXiv ( What is alphaXiv? ) Links to Code Toggle CatalyzeX Code Finder for Papers ( What is CatalyzeX? ) DagsHub Toggle DagsHub ( What is DagsHub? ) GotitPub Toggle Gotit.pub ( What is GotitPub? ) Huggingface Toggle Hugging Face ( What is Huggingface? ) ScienceCast Toggle ScienceCast ( What is ScienceCast? ) Demos Demos Replicate Toggle Replicate ( What is Replicate? ) Spaces Toggle Hugging Face Spaces ( What is Spaces? ) Spaces Toggle TXYZ.AI ( What is TXYZ.AI? ) Related Papers Recommenders and Search Tools Link to Influence Flower Influence Flower ( What are Influence Flowers? ) Core recommender toggle CORE Recommender ( What is CORE? ) Author Venue Institution Topic About",
+      "searched_keywords_found_duplicates": [
+        "guide RNA"
+      ],
+      "primary_abstract_matched_keywords": [],
+      "secondary_abstract_matched_keywords": [],
+      "duplicate_count": 0,
+      "primary_keyword_hits": 0,
+      "secondary_keyword_hits": 0,
+      "score": 0
+    }
+  ]
+}
